@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/0175-combine-two-tables) |
+| [1164-product-price-at-a-given-date](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/1164-product-price-at-a-given-date) |
 | [1527-patients-with-a-condition](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/1527-patients-with-a-condition) |
 | [1789-primary-department-for-each-employee](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/1789-primary-department-for-each-employee) |
 | [1907-count-salary-categories](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/1907-count-salary-categories) |
