@@ -22,4 +22,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3580-find-consistently-improving-employees](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/3580-find-consistently-improving-employees) |
 | [3586-find-covid-recovery-patients](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/3586-find-covid-recovery-patients) |
 | [3611-find-overbooked-employees](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/3611-find-overbooked-employees) |
+## Array
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/0049-group-anagrams) |
+## Hash Table
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/0049-group-anagrams) |
+## String
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/0049-group-anagrams) |
+## Sorting
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/0049-group-anagrams) |
 <!---LeetCode Topics End-->
