@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0175-combine-two-tables](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/0175-combine-two-tables) |
 | [0185-department-top-three-salaries](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/0185-department-top-three-salaries) |
+| [0570-managers-with-at-least-5-direct-reports](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0626-exchange-seats](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/0626-exchange-seats) |
 | [1164-product-price-at-a-given-date](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/1164-product-price-at-a-given-date) |
 | [1393-capital-gainloss](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/1393-capital-gainloss) |
