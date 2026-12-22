@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0018-4sum](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/0049-group-anagrams) |
 ## Hash Table
 |  |
@@ -41,5 +42,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0018-4sum](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/0049-group-anagrams) |
+## Two Pointers
+|  |
+| ------- |
+| [0018-4sum](https://github.com/AmineCodes1/LeetCode_Submitions/tree/master/0018-4sum) |
 <!---LeetCode Topics End-->
